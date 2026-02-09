@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PurpleIsEverything</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            height: 100vh;
+            background: url("background.jpg") no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            color: #d8b4ff;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        h2 {
+            color: #d8b4ff;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        h3 {
+            color: #d8b4ff;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        .center-box {
+            background: rgba(50, 50, 50, 0.6); /* transparent gray */
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            width: 450px;
+            box-shadow: 0 0 40px rgba(0,0,0,0.6);
+        }
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid rgba(255,255,255,0.6);
+        }
+        .account {
+            margin: 12px 0;
+            padding: 12px;
+            border-radius: 12px;
+            background: rgba(0, 0, 0, 0.4);
+            transition: 0.2s ease;
+        }
+        .account:hover {
+            background: rgba(150, 100, 255, 0.4);
+            transform: scale(1.05);
+        }
+        .account a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 16px;
+            display: block;
+        }
+        .label {
+            font-weight: bold;
+            color: #c084fc;
+        }
+    </style>
+</head>
+<body>
+    <div class="center-box">
+        <img src="profile.gif" alt="Profile Picture" class="profile-pic">
+        <h1>PurpleIsEverything</h1>
+        <h2>she/her</h2>
+
+        <div class="account">
+            <a href="https://github.com/PurpleIsEverything" target="_blank">
+                <span class="label">GitHub</span><br>PurpleIsEverything
+            </a>
+        </div>
+        <div class="account">
+            <a href="https://shadownode.ca/" target="_blank">
+                <span class="label">My Community</span><br>ShadowNode
+            </a>
+        </div>
+        <div class="account">
+            <a href="https://discord.com/" target="_blank">
+                <span class="label">Discord</span><br>purpleiseverything
+            </a>
+        </div>
+        <div class="account">
+            <a href="https://stoat.chat/" target="_blank">
+                <span class="label">Stoat</span><br>PurpleIsEverything#9108
+            </a>
+        </div>
+        <div class="account">
+            <a href="https://matrix.org/" target="_blank">
+                <span class="label">Matrix</span><br>@purpleiseverything:chat.blahaj.zone
+            </a>
+        </div>
+    </div>
+    </body>
+</html>
